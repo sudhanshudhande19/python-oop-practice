@@ -523,4 +523,9 @@ After completing Day 35, I should be able to use Python's time-related functions
 
 > First understand the time logic. Then build the reminder. Finally, improve it with desktop notifications.
 
-**Day 35 Complete — Drink Water Reminder in Python.**
+<p align="center">
+  <img src="https://img.shields.io/badge/Day%2035-Ready%20to%20Code%20%F0%9F%9A%80-22c55e?style=for-the-badge" alt="Day 35"/>
+</p>
+
+<h3 align="center"><b>Sudhanshu Dhande</b></h3>
+<p align="center"><i>B.Tech (AI &amp; ML) · BATU, Lonere · Python OOP Journey</i></p>
