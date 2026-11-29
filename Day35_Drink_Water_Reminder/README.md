@@ -468,102 +468,7 @@ Day35_Drink_Water_Reminder/
     └── drink_water_reminder.py
 ```
 
-## 9. Optional Advanced Challenge — Desktop Notification
-
-After completing the terminal version, improve the application using desktop notifications.
-
-**Explore:** `plyer` library.
-
-### Additional Requirements
-
-- Display notifications outside the terminal.
-- Set a notification title.
-- Set a notification message.
-- Set a notification timeout if supported.
-- Handle library or notification errors.
-
-**Note:** First complete the terminal-based application. Desktop notifications are an optional extension.
-
-## 10. Debugging Practice
-
-Find and fix the errors in these examples.
-
-### Debugging Q1
-
-```python
-import time
-
-print("Drink Water Reminder")
-
-time.sleep()
-
-print("Time to drink water!")
-```
-
-**Task:** Identify the missing argument in `time.sleep()`.
-
-### Debugging Q2
-
-```python
-import time
-
-for i in range(3):
-    print("Drink Water")
-    time.sleep("5")
-```
-
-**Task:** Identify the incorrect argument type passed to `time.sleep()`.
-
-### Debugging Q3
-
-```python
-import time
-
-count = 0
-
-while count < 3:
-    print("Drink Water")
-    time.sleep(2)
-
-print("Reminder completed")
-```
-
-**Task:** Identify why the loop does not stop and correct the counter logic.
-
-### Debugging Q4
-
-```python
-import time
-
-start = time.time()
-time.sleep(3)
-
-end = time.time()
-
-elapsed = start - end
-
-print("Elapsed time:", elapsed)
-```
-
-**Task:** Correct the subtraction order to calculate elapsed time properly.
-
-### Debugging Q5
-
-```python
-import time
-
-interval = input("Enter reminder interval: ")
-
-time.sleep(interval)
-
-print("Drink Water!")
-```
-
-**Task:** Identify why user input needs conversion before being passed to `time.sleep()`.
-
----
-
-## 11. Interview Questions
+## 9. Interview Questions
 
 1. What is the purpose of the `time` module in Python?
 2. What does `time.sleep()` do?
@@ -583,46 +488,7 @@ print("Drink Water!")
 
 ---
 
-
-
-### Part 3 — Interview Questions (Short & Easy Answers)
-
-1. **What is the purpose of the `time` module in Python?**  
-   It provides functions to work with time, delays, and timestamps.
-2. **What does `time.sleep()` do?**  
-   It pauses the program for a given time.
-3. **What unit does `time.sleep()` use?**  
-   It uses seconds.
-4. **What is the difference between `time.time()` and `time.localtime()`?**  
-   `time.time()` gives a timestamp; `time.localtime()` gives readable local date-time parts.
-5. **What does `time.strftime()` do?**  
-   It formats date and time into a readable string.
-6. **How can a `while` loop be used in a reminder application?**  
-   It repeats reminders until the stop condition becomes true.
-7. **How can you stop an infinite loop?**  
-   Use a condition that becomes false or use `break`.
-8. **How can you calculate elapsed time?**  
-   Subtract the start timestamp from the end timestamp.
-9. **What is the purpose of exception handling?**  
-   It handles errors safely so the program does not crash unexpectedly.
-10. **What is the difference between terminal output and desktop notifications?**  
-    Terminal output appears in the console; desktop notifications appear through the operating system.
-11. **What is the `plyer` library used for?**  
-    It can show desktop notifications from Python.
-12. **Why should user input be validated before using it as a time interval?**  
-    To reject invalid, zero, or negative values and avoid errors.
-13. **How can you repeat reminders after a fixed duration?**  
-    Put `time.sleep(interval)` and the reminder message inside a loop.
-14. **Why is a counter useful in a reminder application?**  
-    It tracks how many reminders have been displayed.
-15. **How would you organize a reminder application using functions?**  
-    Make separate functions for settings, validation, showing reminders, and starting the reminder loop.
-
-> **Quick memory trick:** `sleep` = wait, `loop` = repeat, `counter` = count, `strftime` = format time.
-
----
-
-## 12. Day 35 Completion Checklist
+## 10. Day 35 Completion Checklist
 
 - [ ] Understand the Drink Water Reminder application.
 - [ ] Understand the `time` module.
@@ -641,7 +507,7 @@ print("Drink Water!")
 
 ---
 
-## 13. GitHub Commit
+## 11. GitHub Commit
 
 ```bash
 git add .
