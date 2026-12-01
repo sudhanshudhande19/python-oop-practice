@@ -780,5 +780,9 @@ After completing Day 33, I should be able to create generator functions, use `yi
 **Day 33 Complete — Generators in Python.**
 
 ---
+<p align="center">
+  <img src="https://img.shields.io/badge/Day%2033-Ready%20to%20Code%20%F0%9F%9A%80-22c55e?style=for-the-badge" alt="Day 33"/>
+</p>
 
-<p align="center"><b>Created with dedication by Sudhanshu Dhande</b></p>
+<h3 align="center"><b>Sudhanshu Dhande</b></h3>
+<p align="center"><i>B.Tech (AI &amp; ML) · BATU, Lonere · Python OOP Journey</i></p>
