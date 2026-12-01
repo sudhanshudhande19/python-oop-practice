@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+<title id="title">Day 36 — Regular Expressions in Python</title><desc id="desc">A dimensional neon 3D programming banner for Day 36, by Sudhanshu Dhande.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080d25"/><stop offset=".55" stop-color="#14265a"/><stop offset="1" stop-color="#32145b"/></linearGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c5ffff"/><stop offset=".38" stop-color="#38e8ff"/><stop offset="1" stop-color="#0875c9"/></linearGradient>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0c8ff"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#5b21b6"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff4b0"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+ <filter id="shadow" x="-40%" y="-40%" width="180%" height="200%"><feGaussianBlur in="SourceAlpha" stdDeviation="12"/><feOffset dy="18"/><feComponentTransfer><feFuncA type="linear" slope=".55"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#8be9ff" stroke-opacity=".12" stroke-width="1"/></pattern>
+</defs>
+<rect width="1600" height="520" rx="34" fill="url(#bg)"/><rect width="1600" height="520" rx="34" fill="url(#grid)"/>
+<g opacity=".25" fill="none" stroke="#72e7ff"><path d="M0 390L400 150 760 390 1120 140 1600 390" stroke-width="2"/><path d="M0 430L400 190 760 430 1120 180 1600 430"/></g>
+<g filter="url(#shadow)" transform="translate(120 90)"><path d="M30 40L360 0 420 44 90 88Z" fill="#55dfff" opacity=".45"/><path d="M90 88L420 44V320L90 364Z" fill="#0a4e91"/><path d="M30 40L90 88V364L30 316Z" fill="#092d65"/><path d="M30 40L360 0 420 44 90 88Z" fill="url(#cyan)"/><text x="225" y="235" text-anchor="middle" font-family="Arial,sans-serif" font-size="174" font-weight="900" fill="#06284d" opacity=".55">36</text><text x="210" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-size="174" font-weight="900" fill="url(#gold)" stroke="#fff2b0" stroke-width="3">36</text></g>
+<g transform="translate(620 112)"><text x="0" y="42" fill="#8ef5ff" font-family="Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="8">PYTHON LEARNING JOURNEY</text><text x="0" y="130" fill="#ffffff" font-family="Arial,sans-serif" font-size="64" font-weight="900">REGULAR EXPRESSIONS</text><text x="2" y="185" fill="#c8d8ff" font-family="Arial,sans-serif" font-size="34" font-weight="600">Search • Extract • Validate • Replace</text><g transform="translate(0 230)" filter="url(#shadow)"><rect width="570" height="78" rx="18" fill="#111c48" stroke="#55eaff" stroke-width="2"/><text x="28" y="51" fill="#a7f3ff" font-family="monospace" font-size="30">r"\d+  |  [A-Z]  |  \w+"</text></g><text x="0" y="385" fill="#ffffff" font-family="Arial,sans-serif" font-size="30" font-weight="700">Created by: Sudhanshu Dhande</text></g>
+<g fill="url(#violet)" opacity=".9"><path d="M1390 65l18 42 46 5-35 30 10 45-39-24-39 24 10-45-35-30 46-5z"/><circle cx="1470" cy="350" r="22"/><circle cx="1320" cy="420" r="10" fill="url(#gold)"/></g>
+<g fill="#b9f7ff" opacity=".8"><circle cx="560" cy="55" r="5"/><circle cx="540" cy="430" r="7"/><circle cx="1510" cy="230" r="5"/><circle cx="1010" cy="55" r="4"/></g>
+</svg>
