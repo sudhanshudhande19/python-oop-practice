@@ -694,88 +694,7 @@ Day36_Regular_Expressions/
     └── text_pattern_analyzer.py
 ```
 
----
-
-# 16. Debugging Practice
-
-Find and fix the errors in these examples.
-
-### Debugging Q1
-
-```python
-import re
-
-text = "Python is easy"
-
-result = re.search("Java", text)
-
-print(result.group())
-```
-
-**Task:** Identify why calling `group()` fails when no match is found. Add a suitable check.
-
-### Debugging Q2
-
-```python
-import re
-
-text = "My age is 21"
-
-numbers = re.findall("\d+", text)
-
-print(numbers)
-```
-
-**Task:** Rewrite the regex pattern using a raw string.
-
-### Debugging Q3
-
-```python
-import re
-
-text = "Python is powerful"
-
-result = re.match("powerful", text)
-
-print(result)
-```
-
-**Task:** Explain why `re.match()` does not find the word and choose an appropriate function.
-
-### Debugging Q4
-
-```python
-import re
-
-text = "I like Java"
-
-new_text = re.sub("Java", text)
-
-print(new_text)
-```
-
-**Task:** Identify the missing replacement argument in `re.sub()`.
-
-### Debugging Q5
-
-```python
-import re
-
-phone = "9876543210"
-
-pattern = r"\d{10}"
-
-if re.search(pattern, phone):
-    print("Valid phone number")
-else:
-    print("Invalid phone number")
-```
-
-**Task:** Improve the validation so that the entire input must contain exactly ten digits, not just a ten-digit substring.
-
----
-
-# 17. Interview Questions — Short & Easy Answers
+# 16. Interview Questions — Short & Easy Answers
 
 1. What is a Regular Expression?
 
@@ -817,12 +736,9 @@ else:
 
 20. Can a regex pattern guarantee that an email address is valid?
 
-
 ---
 
----
-
-# 18. Day 36 Completion Checklist
+# 17. Day 36 Completion Checklist
 
 - [ ] Understand Regular Expressions.
 - [ ] Import and use the `re` module.
@@ -844,7 +760,7 @@ else:
 
 ---
 
-# 19. GitHub Commit
+# 18. GitHub Commit
 
 ```bash
 git add .
