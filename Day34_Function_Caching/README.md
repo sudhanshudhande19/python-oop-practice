@@ -802,4 +802,9 @@ After completing Day 34, I should be able to use caching decorators, understand 
 
 ---
 
-<p align="center"><b>Created with dedication by Sudhanshu Dhande</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Day%2034-Ready%20to%20Code%20%F0%9F%9A%80-22c55e?style=for-the-badge" alt="Day 34"/>
+</p>
+
+<h3 align="center"><b>Sudhanshu Dhande</b></h3>
+<p align="center"><i>B.Tech (AI &amp; ML) · BATU, Lonere · Python OOP Journey</i></p>
