@@ -1,51 +1,51 @@
-## Part 3 — Generator Interview Questions (Short & Easy Answers)
+## Part 3 — Generator Interview Questions (Short & Easy Answers) 
 
-> Note: Uploaded Day 33 file mein OOP interview questions nahi hain. Ismein Generators ke 16 interview questions hain. Neeche unhi original questions ke short answers diye gaye hain.
+> Note: The uploaded Day 33 file does not contain OOP interview questions. It contains 16 Generator interview questions. Below are short and easy-to-remember answers to those original questions.
 
 ### Q1. What is a Generator in Python?
-**Answer:** Generator ek function hai jo values ek-ek karke produce karta hai.
+**Answer:** A generator is a function that produces values one at a time.
 
 ### Q2. What is the difference between a normal function and a generator function?
-**Answer:** Normal function usually `return` se value deta hai; generator `yield` se values one by one deta hai.
+**Answer:** A normal function usually returns a value using return; a generator produces values one by one using yield.
 
-### Q3. What is the purpose of the `yield` keyword?
-**Answer:** `yield` value deta hai aur function ko pause karta hai, taaki baad mein wahi se continue ho.
+### Q3. What is the purpose of the yield keyword?
+**Answer:** yield returns a value and pauses the function so it can continue later.
 
-### Q4. What is the difference between `return` and `yield`?
-**Answer:** `return` function ko end karta hai; `yield` function ko pause karta hai.
+### Q4. What is the difference between return and yield?
+**Answer:** return ends the function; yield pauses the function.
 
-### Q5. What does the `next()` function do?
-**Answer:** `next()` generator ya iterator se agla item return karta hai.
+### Q5. What does the next() function do?
+**Answer:** next() returns the next item from a generator or iterator.
 
 ### Q6. What is a generator object?
-**Answer:** Generator function call karne par jo object milta hai, wahi generator object hai.
+**Answer:** A generator object is created when we call a generator function.
 
 ### Q7. What is an iterator?
-**Answer:** Iterator ek object hai jo ek baar mein next value deta hai.
+**Answer:** An iterator is an object that provides one value at a time.
 
 ### Q8. What is the difference between an iterable and an iterator?
-**Answer:** Iterable par loop chala sakte hain; iterator se `next()` ke through values le sakte hain.
+**Answer:** An iterable can be looped over; an iterator provides values using next().
 
 ### Q9. What is lazy evaluation?
-**Answer:** Lazy evaluation mein value tabhi calculate hoti hai jab uski zaroorat hoti hai.
+**Answer:** Lazy evaluation means calculating a value only when it is needed.
 
 ### Q10. How do generators help save memory?
-**Answer:** Generator saari values store nahi karta; values ek-ek karke produce karta hai.
+**Answer:** Generators do not store all values at once; they produce values one by one.
 
 ### Q11. What is a generator expression?
-**Answer:** Generator expression parentheses `()` se banne wala short generator syntax hai.
+**Answer:** A generator expression is a short way to create a generator using parentheses ().
 
 ### Q12. What is the difference between a list comprehension and a generator expression?
-**Answer:** List comprehension poori list banata hai; generator expression values zaroorat par deta hai.
+**Answer:** A list comprehension creates the entire list; a generator expression produces values only when needed.
 
-### Q13. What is `StopIteration`?
-**Answer:** Jab iterator ya generator ki saari values khatam ho jaati hain, tab `StopIteration` aata hai.
+### Q13. What is StopIteration?
+Answer: StopIteration occurs when an iterator or generator has no more values to provide.
 
 ### Q14. Can a generator be reused after it is exhausted?
-**Answer:** Nahi. Naya generator object banane ke liye generator function ko dobara call karna padta hai.
+**Answer:** No. We must call the generator function again to create a new generator object.
 
-### Q15. What happens to a generator's state after `yield`?
-**Answer:** Generator apni current position aur local state yaad rakhta hai, phir next request par continue karta hai.
+### Q15. What happens to a generator's state after yield?
+**Answer:** The generator remembers its current position and local state, then continues from there when requested.
 
 ### Q16. When should you use generators in real-world applications?
-**Answer:** Large files, big datasets, streaming data, ya jab values one by one process karni hon.
+**Answer:** Use generators for large files, big datasets, streaming data, or processing values one at a time.
