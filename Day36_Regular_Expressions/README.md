@@ -778,64 +778,44 @@ else:
 # 17. Interview Questions — Short & Easy Answers
 
 1. What is a Regular Expression?
-   **Answer:** RegEx text mein kisi pattern ko search, extract, validate ya replace karne ka tarika hai.
 
 2. What is the purpose of Python's `re` module?
-   **Answer:** Python ka `re` module regular expressions par kaam karne ke liye hota hai.
 
 3. What is the difference between `re.search()` and `re.match()`?
-   **Answer:** `search()` poore text mein dhoondhta hai; `match()` sirf beginning par check karta hai.
 
 4. What does `re.findall()` return?
-   **Answer:** `findall()` pattern ke saare non-overlapping matches ki list return karta hai.
 
 5. What is the purpose of `re.sub()`?
-   **Answer:** `re.sub()` matching text ko naye text se replace karta hai.
 
 6. What is the use of `re.split()`?
-   **Answer:** `re.split()` pattern ke basis par string ko parts mein todta hai.
 
 7. What does `\d` represent?
-   **Answer:** `\d` kisi bhi digit `0–9` ko represent karta hai.
 
 8. What does `\w` represent?
-   **Answer:** `\w` word character ko match karta hai: letters, digits aur underscore.
 
 9. What does `\s` represent?
-   **Answer:** `\s` whitespace ko match karta hai, jaise space, tab aur newline.
 
 10. What is the difference between `*` and `+`?
-   **Answer:** `*` zero ya zyada baar; `+` one ya zyada baar match karta hai.
 
 11. What does the `?` quantifier mean?
-   **Answer:** `?` ka matlab zero ya one occurrence hota hai.
 
 12. What is the purpose of `{n}`?
-   **Answer:** `{n}` pattern ko exactly `n` times match karta hai; jaise `\d{4}` four digits.
 
 13. What do `^` and `$` represent?
-   **Answer:** `^` string ki beginning aur `$` string ke end ko show karta hai.
 
 14. Why are raw strings commonly used in regex patterns?
-   **Answer:** Raw string `r"..."` backslash ko as-it-is rakhti hai, isliye regex likhna easy hota hai.
 
 15. How can you extract all numbers from a sentence?
-   **Answer:** `re.findall(r"\d+", text)` se sentence ke saare numbers mil sakte hain.
 
 16. How can you find email-like patterns in text?
-   **Answer:** Email-like pattern banakar `re.findall(pattern, text)` use karte hain.
 
 17. What is the difference between `re.search()` and `re.findall()`?
-   **Answer:** `search()` first match object deta hai; `findall()` saare matches ki list deta hai.
 
 18. How can you replace repeated spaces with a single space?
-   **Answer:** `re.sub(r"\s+", " ", text)` repeated whitespace ko single space bana deta hai.
 
 19. What is the difference between `re.match()` and `re.fullmatch()`?
-   **Answer:** `match()` beginning se match karta hai; `fullmatch()` poori string ko pattern se match karna zaroori banata hai.
 
 20. Can a regex pattern guarantee that an email address is valid?
-   **Answer:** Nahi. Regex basic format check kar sakta hai, lekin email ke actual/active hone ki guarantee nahi deta.
 
 
 ---
