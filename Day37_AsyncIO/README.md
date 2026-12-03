@@ -711,91 +711,7 @@ Day37_AsyncIO/
 ```
 
 ---
-
-# 13. Debugging Practice
-
-Find and fix the errors in these examples.
-
-### Debugging Q1
-
-```python
-import asyncio
-
-def greet():
-    print("Hello AsyncIO")
-
-asyncio.run(greet())
-```
-
-**Task:** Identify why `asyncio.run()` cannot execute this normal function as a coroutine. Correct the function definition.
-
-### Debugging Q2
-
-```python
-import asyncio
-
-async def task():
-    print("Task started")
-    asyncio.sleep(2)
-    print("Task completed")
-
-asyncio.run(task())
-```
-
-**Task:** Identify why the asynchronous sleep is not being awaited. Correct the statement.
-
-### Debugging Q3
-
-```python
-import asyncio
-
-async def task():
-    await asyncio.sleep(2)
-    print("Task completed")
-
-task()
-```
-
-**Task:** Identify why creating a coroutine object alone does not execute it. Run the coroutine correctly.
-
-### Debugging Q4
-
-```python
-import asyncio
-
-async def task1():
-    await asyncio.sleep(2)
-    print("Task 1 completed")
-
-async def task2():
-    await asyncio.sleep(1)
-    print("Task 2 completed")
-
-async def main():
-    await task1()
-    asyncio.gather(task2())
-
-asyncio.run(main())
-```
-
-**Task:** Identify why the second task is not properly awaited. Correct the code so both tasks complete.
-
-### Debugging Q5
-
-```python
-import asyncio
-
-async def main():
-    await asyncio.sleep("3")
-
-asyncio.run(main())
-```
-
-**Task:** Identify the incorrect argument type passed to `asyncio.sleep()` and correct it.
-
----
-
-# 14. Interview Questions
+# 13. Interview Questions
 
 1. What is asynchronous programming?
 2. What is AsyncIO in Python?
@@ -821,72 +737,7 @@ asyncio.run(main())
 
 ---
 
-# Part 3 — AsyncIO Interview Questions (Short & Easy Answers)
-
-### Q1. What is asynchronous programming?
-**Answer:** It allows a program to work on other tasks while waiting for an operation to finish.
-
-### Q2. What is AsyncIO in Python?
-**Answer:** AsyncIO is a Python library for writing and managing asynchronous programs.
-
-### Q3. What is the purpose of the `asyncio` module?
-**Answer:** It helps create, run, and manage asynchronous tasks and coroutines.
-
-### Q4. What is the difference between synchronous and asynchronous programming?
-**Answer:** Synchronous tasks usually run one after another; asynchronous tasks can make progress while others are waiting.
-
-### Q5. What does the `async` keyword do?
-**Answer:** `async` defines an asynchronous function, also called a coroutine function.
-
-### Q6. What does the `await` keyword do?
-**Answer:** `await` pauses a coroutine until an awaitable operation is ready, allowing other tasks to run.
-
-### Q7. What is a coroutine?
-**Answer:** A coroutine is an asynchronous operation created by calling an `async def` function.
-
-### Q8. What is an event loop?
-**Answer:** An event loop manages and schedules asynchronous tasks.
-
-### Q9. What is the purpose of `asyncio.run()`?
-**Answer:** `asyncio.run()` runs a top-level coroutine until it completes.
-
-### Q10. What does `asyncio.sleep()` do?
-**Answer:** It pauses the current coroutine without blocking the event loop.
-
-### Q11. What is the difference between `time.sleep()` and `asyncio.sleep()`?
-**Answer:** `time.sleep()` blocks the thread; `asyncio.sleep()` pauses a coroutine and lets other async tasks run.
-
-### Q12. What is the purpose of `asyncio.gather()`?
-**Answer:** It runs multiple awaitable operations concurrently and waits for them to finish.
-
-### Q13. What is concurrent execution?
-**Answer:** Concurrent execution means multiple tasks can make progress during overlapping periods.
-
-### Q14. What is the difference between sequential and concurrent execution?
-**Answer:** Sequential execution runs tasks one after another; concurrent execution overlaps their progress.
-
-### Q15. Does AsyncIO automatically run CPU-heavy tasks in parallel?
-**Answer:** No. AsyncIO is mainly useful for I/O-bound tasks and does not automatically parallelize CPU-heavy work.
-
-### Q16. What type of tasks benefit most from AsyncIO?
-**Answer:** I/O-bound tasks such as API calls, network requests, and waiting for database responses.
-
-### Q17. Why must a coroutine be awaited or scheduled?
-**Answer:** Calling an async function only creates a coroutine object; it must be awaited or scheduled to run.
-
-### Q18. How can exceptions be handled in asynchronous functions?
-**Answer:** Use `try` and `except` around the code that may raise an error, including awaited calls.
-
-### Q19. Can multiple coroutines run under one event loop?
-**Answer:** Yes. One event loop can manage multiple coroutines and schedule them as they become ready.
-
-### Q20. What is the difference between concurrency and parallelism?
-**Answer:** Concurrency means tasks make progress in overlapping periods; parallelism means tasks execute at the same time.
-
-
----
-
-# 15. Day 37 Completion Checklist
+# 14. Day 37 Completion Checklist
 
 - [ ] Understand asynchronous programming.
 - [ ] Understand synchronous vs asynchronous execution.
@@ -907,7 +758,7 @@ asyncio.run(main())
 
 ---
 
-# 16. GitHub Commit
+# 15. GitHub Commit
 
 ```bash
 git add .
@@ -923,4 +774,9 @@ After completing Day 37, I should be able to understand asynchronous programming
 
 > Understand `async` and `await` first. Then learn how the event loop manages multiple tasks.
 
-**Day 37 Complete — AsyncIO in Python.**
+<p align="center">
+  <img src="https://img.shields.io/badge/Day%2037-Ready%20to%20Code%20%F0%9F%9A%80-22c55e?style=for-the-badge" alt="Day 37"/>
+</p>
+
+<h3 align="center"><b>Sudhanshu Dhande</b></h3>
+<p align="center"><i>B.Tech (AI &amp; ML) · BATU, Lonere · Python OOP Journey</i></p>
