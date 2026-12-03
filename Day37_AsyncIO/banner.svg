@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07152f"/><stop offset="0.55" stop-color="#102b55"/><stop offset="1" stop-color="#24104c"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#fff4b0"/><stop offset="0.35" stop-color="#ffcb55"/><stop offset="1" stop-color="#d66b16"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a8f4ff"/><stop offset="1" stop-color="#20a9df"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="10"/><feOffset dx="0" dy="14" result="off"/><feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#6cc9ff" stroke-opacity=".12" stroke-width="1"/></pattern>
+</defs>
+<rect width="1600" height="520" rx="34" fill="url(#bg)"/>
+<rect width="1600" height="520" rx="34" fill="url(#grid)"/>
+<circle cx="1370" cy="100" r="190" fill="#5d36a8" opacity=".18"/><circle cx="180" cy="440" r="230" fill="#13b8d4" opacity=".12"/>
+<g opacity=".65" stroke="#55d9ff" stroke-width="3" fill="none"><path d="M90 110h150l45 45h110"/><path d="M1260 390h120l45-45h100"/><circle cx="90" cy="110" r="7" fill="#55d9ff"/><circle cx="1450" cy="345" r="7" fill="#55d9ff"/></g>
+<g transform="translate(115 95)" filter="url(#shadow)">
+  <path d="M0 55 62 20 124 55 62 91Z" fill="#0a6b9a" stroke="#9aeaff" stroke-width="3"/><path d="M0 55v75l62 38V91Z" fill="#075078" stroke="#6bdcff" stroke-width="3"/><path d="M124 55v75l-62 38V91Z" fill="#123d78" stroke="#6bdcff" stroke-width="3"/>
+  <path d="M30 62 62 44 94 62 62 80Z" fill="url(#cyan)" opacity=".9"/>
+</g>
+<g transform="translate(1330 110)" filter="url(#shadow)"><path d="M0 45 58 12 116 45 58 78Z" fill="url(#gold)" stroke="#fff0b0" stroke-width="3"/><path d="M0 45v70l58 35V78Z" fill="#b85c16" stroke="#ffd77b" stroke-width="3"/><path d="M116 45v70l-58 35V78Z" fill="#8b3d20" stroke="#ffd77b" stroke-width="3"/></g>
+<text x="800" y="150" text-anchor="middle" fill="#9deaff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" letter-spacing="8">PYTHON LEARNING JOURNEY</text>
+<g filter="url(#shadow)"><text x="808" y="315" text-anchor="middle" fill="#06152c" stroke="#06152c" stroke-width="18" paint-order="stroke" font-family="Arial, Helvetica, sans-serif" font-size="142" font-weight="900" letter-spacing="4">DAY 37</text><text x="800" y="300" text-anchor="middle" fill="url(#gold)" stroke="#fff0ad" stroke-width="2" paint-order="stroke" font-family="Arial, Helvetica, sans-serif" font-size="142" font-weight="900" letter-spacing="4">DAY 37</text></g>
+<text x="800" y="375" text-anchor="middle" fill="#e6f7ff" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700">ASYNCIO IN PYTHON</text>
+<rect x="535" y="408" width="530" height="2" rx="1" fill="#50d8ff" opacity=".8"/>
+<text x="800" y="458" text-anchor="middle" fill="#ffdc8b" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" letter-spacing="2">SUDHANSHU DHANDE</text>
+<g fill="#b4edff" opacity=".8"><circle cx="380" cy="220" r="5"/><circle cx="1210" cy="205" r="6"/><circle cx="430" cy="390" r="4"/><circle cx="1170" cy="420" r="4"/></g>
+</svg>
