@@ -67,6 +67,6 @@ for t in threads:
     t.join()
 
 # Display results
-print("Student Results:")
+print("Student Results:-")
 for data in results:
     print(data)
