@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title desc">
+  <title id="title">Day 38 — Multithreading in Python</title>
+  <desc id="desc">A dimensional technology banner with glowing thread paths and the name Sudhanshu Dhande.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07142d"/><stop offset="0.55" stop-color="#142b58"/><stop offset="1" stop-color="#090f25"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b9ffff"/><stop offset="0.45" stop-color="#32d9ff"/><stop offset="1" stop-color="#0876d8"/></linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0c7ff"/><stop offset="0.5" stop-color="#a855f7"/><stop offset="1" stop-color="#5522a5"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#fff5bd"/><stop offset="0.45" stop-color="#ffc857"/><stop offset="1" stop-color="#d97706"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="10"/><feOffset dx="0" dy="15" result="o"/><feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#80cfff" stroke-opacity=".10" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1600" height="560" rx="34" fill="url(#bg)"/>
+  <rect width="1600" height="560" rx="34" fill="url(#grid)"/>
+  <g opacity=".23" fill="none" stroke="#43d9ff" stroke-width="2"><path d="M0 390 C260 250 330 500 610 350S980 220 1210 360 1450 420 1600 280"/><path d="M0 430 C260 290 330 540 610 390S980 260 1210 400 1450 460 1600 320"/></g>
+  <g filter="url(#glow)" fill="none" stroke-linecap="round"><path d="M1050 115 C1190 20 1260 220 1400 125 S1530 90 1580 150" stroke="#30dfff" stroke-width="5"/><path d="M1030 170 C1170 75 1240 275 1380 180 S1510 145 1560 205" stroke="#a855f7" stroke-width="4"/><path d="M1080 225 C1210 130 1280 330 1420 235 S1540 200 1590 260" stroke="#ffc857" stroke-width="3"/></g>
+  <g filter="url(#shadow)">
+    <path d="M120 145 L185 105 L250 145 L250 215 L185 255 L120 215Z" fill="#0a1b3c" stroke="#3ce3ff" stroke-width="3"/>
+    <path d="M145 150 L185 126 L225 150 L225 198 L185 222 L145 198Z" fill="url(#cyan)" opacity=".95"/>
+    <path d="M165 174h40M185 154v40" stroke="#072448" stroke-width="8" stroke-linecap="round"/>
+    <path d="M275 145 L340 105 L405 145 L405 215 L340 255 L275 215Z" fill="#17143e" stroke="#b875ff" stroke-width="3"/>
+    <path d="M300 150 L340 126 L380 150 L380 198 L340 222 L300 198Z" fill="url(#violet)"/>
+    <path d="M318 174h44" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+    <path d="M430 145 L495 105 L560 145 L560 215 L495 255 L430 215Z" fill="#2b1c24" stroke="#ffc857" stroke-width="3"/>
+    <path d="M455 150 L495 126 L535 150 L535 198 L495 222 L455 198Z" fill="url(#gold)"/>
+    <path d="M477 162l18 24 18-24" fill="none" stroke="#58340a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <text x="855" y="205" font-size="40" font-weight="700" letter-spacing="9" fill="#8eeaff">PYTHON LEARNING JOURNEY</text>
+    <text x="850" y="330" font-size="150" font-weight="900" letter-spacing="2" fill="#020817" stroke="#020817" stroke-width="18" paint-order="stroke">DAY 38</text>
+    <text x="842" y="310" font-size="150" font-weight="900" letter-spacing="2" fill="url(#cyan)" stroke="#d5fbff" stroke-width="2" paint-order="stroke" filter="url(#glow)">DAY 38</text>
+    <text x="850" y="390" font-size="48" font-weight="800" letter-spacing="5" fill="#ffffff">MULTITHREADING IN PYTHON</text>
+    <text x="850" y="465" font-size="31" font-weight="700" letter-spacing="3" fill="#ffd477">SUDHANSHU DHANDE</text>
+  </g>
+  <g fill="#b8f5ff" filter="url(#glow)"><circle cx="680" cy="115" r="5"/><circle cx="1020" cy="420" r="5"/><circle cx="1460" cy="80" r="5"/><circle cx="610" cy="470" r="4"/></g>
+  <rect x="3" y="3" width="1594" height="554" rx="32" fill="none" stroke="#6ceaff" stroke-opacity=".65" stroke-width="5"/>
+</svg>
