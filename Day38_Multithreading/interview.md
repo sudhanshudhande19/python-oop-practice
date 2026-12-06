@@ -1,4 +1,4 @@
-# 17. Part 3 — Multithreading Interview Questions (Short & Easy Answers)
+# 16. Part 3 — Multithreading Interview Questions (Short & Easy Answers)
 
 ### Q1. What is multithreading?
 **Answer:** Multithreading is a technique that uses multiple threads in one process to handle tasks concurrently.

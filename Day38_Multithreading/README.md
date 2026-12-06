@@ -828,102 +828,7 @@ Day38_Multithreading/
 
 ---
 
-# 16. Debugging Practice
-
-Find and fix the errors in these examples.
-
-### Debugging Q1
-
-```python
-import threading
-
-def task():
-    print("Task running")
-
-t1 = threading.Thread(target=task())
-
-t1.start()
-```
-
-**Task:** Identify why the function is called immediately instead of being passed as the thread target. Correct the target argument.
-
-### Debugging Q2
-
-```python
-import threading
-
-def task():
-    print("Task completed")
-
-t1 = threading.Thread(target=task)
-
-t1.join()
-```
-
-**Task:** Identify why the thread has not been started before calling `join()`. Correct the execution order.
-
-### Debugging Q3
-
-```python
-import threading
-
-def greet(name):
-    print("Hello", name)
-
-t1 = threading.Thread(target=greet, args=("Rahul"))
-
-t1.start()
-t1.join()
-```
-
-**Task:** Correct the `args` value so that the name is passed as a one-item tuple.
-
-### Debugging Q4
-
-```python
-import threading
-
-counter = 0
-lock = threading.Lock()
-
-def update():
-    global counter
-
-    with lock:
-        counter += 1
-
-t1 = threading.Thread(target=update)
-t2 = threading.Thread(target=update)
-
-t1.start()
-t2.start()
-
-print("Counter:", counter)
-```
-
-**Task:** Identify why the counter may be printed before both threads finish. Add the necessary synchronization.
-
-### Debugging Q5
-
-```python
-import threading
-import time
-
-def task():
-    time.sleep(2)
-    print("Task completed")
-
-t1 = threading.Thread(target=task)
-
-t1.start()
-t1.start()
-```
-
-**Task:** Identify why the same thread object cannot be started twice. Correct the code by creating a separate thread object if another execution is needed.
-
----
-
-# 17. Part 3 — Multithreading Interview Questions (Short & Easy Answers)
+# 16. Part 3 — Multithreading Interview Questions (Short & Easy Answers)
 
 ### Q1. What is multithreading?
 
@@ -967,7 +872,7 @@ t1.start()
 
 ---
 
-# 18. Day 38 Completion Checklist
+# 17. Day 38 Completion Checklist
 
 - [ ] Understand multithreading.
 - [ ] Understand threads and the main thread.
@@ -990,7 +895,7 @@ t1.start()
 
 ---
 
-# 19. GitHub Commit
+# 18. GitHub Commit
 
 ```bash
 git add .
