@@ -911,4 +911,9 @@ After completing Day 38, I should be able to create and manage multiple threads,
 
 > First understand how a thread works. Then learn to start and manage multiple threads safely.
 
-**Day 38 Complete — Multithreading in Python.**
+<p align="center">
+  <img src="https://img.shields.io/badge/Day%2038-Ready%20to%20Code%20%F0%9F%9A%80-22c55e?style=for-the-badge" alt="Day 38"/>
+</p>
+
+<h3 align="center"><b>Sudhanshu Dhande</b></h3>
+<p align="center"><i>B.Tech (AI &amp; ML) · BATU, Lonere · Python OOP Journey</i></p>
