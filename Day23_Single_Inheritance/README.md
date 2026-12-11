@@ -714,17 +714,16 @@ Day23_Single_Inheritance/
 │   └── single_inheritance.py
 │
 ├── practice/
-│   ├── basic_inheritance.py
-│   ├── intermediate_inheritance.py
-│   └── advanced_inheritance.py
+│   ├── Q01 to Q12.py
+│ 
 │
 ├── project/
-│   ├── employee.py
-│   ├── manager.py
-│   ├── developer.py
-│   └── main.py
-│
-└── requirements.txt
+   ├── employee.py
+   ├── manager.py
+   ├── developer.py
+   └── main.py
+
+
 ```
 
 ### File Responsibilities
