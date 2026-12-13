@@ -20,6 +20,8 @@
 
 #----------------------------------------------------------------------------
 
+import threading
+import time
 
 def task1(no):
     print(f'start the task 1 but wait for {no} sconde')
