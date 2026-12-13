@@ -22,8 +22,7 @@
 
 #---------------------------------------------------------------------------------------
 
-import threading
-import time
+
 
 def worker():
     print("Worker thread started")
