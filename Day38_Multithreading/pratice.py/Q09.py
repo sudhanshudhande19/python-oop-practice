@@ -21,8 +21,7 @@
 
 #-------------------------------------------------------------------
 
-import threading
-import time
+
 
 def worker(name):
     print(f"My College Name is {name}")
