@@ -30,3 +30,11 @@ def task():
 t1 = threading.Thread(target=task)
 t1.start()
 t1.join()
+
+import threading
+
+def task():
+    print('Start the task')
+
+t1 = threading.Thread(target=task)
+t1.start()
