@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-label="Day 39 Python Multiprocessing banner by Sudhanshu Dhande">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07142d"/><stop offset=".55" stop-color="#142c5c"/><stop offset="1" stop-color="#35135e"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff7bd"/><stop offset=".48" stop-color="#ffc247"/><stop offset="1" stop-color="#e66a20"/></linearGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c6fbff"/><stop offset=".5" stop-color="#42dff0"/><stop offset="1" stop-color="#2873dc"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="170%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="13"/><feOffset dx="9" dy="17" result="o"/><feComponentTransfer><feFuncA type="linear" slope=".55"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#9bc9ff" stroke-opacity=".10"/></pattern>
+</defs>
+<rect width="1600" height="560" rx="34" fill="url(#bg)"/><rect width="1600" height="560" rx="34" fill="url(#grid)"/>
+<circle cx="1370" cy="120" r="220" fill="#684bd1" opacity=".18"/><circle cx="170" cy="480" r="230" fill="#12c4df" opacity=".10"/>
+<!-- 3D CPU chip -->
+<g transform="translate(1190 135)" stroke="#b8f3ff" stroke-width="5" stroke-linejoin="round" filter="url(#shadow)">
+ <path d="M85 0h170l85 49-170 98-170-98z" fill="#54d9ed"/><path d="M0 49v178l170 98V147z" fill="#246db9"/><path d="M340 49v178l-170 98V147z" fill="#173f8b"/>
+ <path d="M85 85h170v95H85z" fill="#101e48" stroke="#ffd36b" stroke-width="6"/><path d="M112 110h116v44H112z" fill="none" stroke="#55e6f2" stroke-width="5"/>
+ <g stroke="#ffc85a" stroke-width="7"><path d="M170 -22v-38M120 -10l-18 -32M220 -10l18 -32M-24 95h-38M-24 155h-38M364 95h38M364 155h38M120 340l-18 34M220 340l18 34"/></g>
+</g>
+<!-- floating dimensional cubes -->
+<g stroke="#d7f7ff" stroke-opacity=".6" stroke-width="3"><path d="M1050 75l45-26 45 26-45 27z" fill="#ffbf45"/><path d="M1050 75v52l45 26v-51z" fill="#d77a20"/><path d="M1140 75v52l-45 26v-51z" fill="#a84e1c"/><path d="M1080 390l38-22 38 22-38 22z" fill="#51dff0"/><path d="M1080 390v45l38 22v-45z" fill="#267fbe"/><path d="M1156 390v45l-38 22v-45z" fill="#174c91"/></g>
+<g filter="url(#shadow)">
+ <text x="105" y="150" font-family="Arial,Helvetica,sans-serif" font-size="37" font-weight="700" letter-spacing="8" fill="#9deeff">PYTHON • PARALLEL EXECUTION</text>
+ <text x="96" y="315" font-family="Arial,Helvetica,sans-serif" font-size="136" font-weight="900" letter-spacing="2" fill="#07132c" stroke="#07132c" stroke-width="18" paint-order="stroke">DAY 39</text>
+ <text x="88" y="296" font-family="Arial,Helvetica,sans-serif" font-size="136" font-weight="900" letter-spacing="2" fill="url(#gold)" stroke="#fff0a8" stroke-width="2" paint-order="stroke">DAY 39</text>
+ <text x="105" y="390" font-family="Arial,Helvetica,sans-serif" font-size="49" font-weight="800" letter-spacing="3" fill="url(#cyan)">MULTIPROCESSING</text>
+</g>
+<path d="M105 430H960" stroke="#79eaff" stroke-width="3" opacity=".7"/>
+<text x="108" y="500" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="700" letter-spacing="3" fill="#f5f7ff">SUDHANSHU DHANDE</text>
+<text x="1480" y="500" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#b8c9ef">LEARN • PRACTICE • BUILD</text>
+</svg>
