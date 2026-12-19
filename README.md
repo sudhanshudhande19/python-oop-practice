@@ -492,17 +492,7 @@ Asynchronous programming
 - Parallel execution
 - Threading vs multiprocessing
 
-### Day 40 — Desktop Notification System
-
-- Understand the Exercise 11 solution.
-- Learn desktop notification logic.
-- Understand the required notification library (for example `plyer`).
-- Display desktop notifications.
-- Configure notification title and message.
-- Handle notification timing.
-
-
-### Day 41 — Course Conclusion & Complete Revision
+### Day 40 — Course Conclusion & Complete Revision
 
 - Revise the complete Python course journey.
 - Review OOP concepts.
@@ -520,6 +510,40 @@ Asynchronous programming
 ## 🚀 Phase 7 — Major Real-World OOP Projects
 
 These projects come after all the learning and practice topics.
+
+### Day 41 —Personal Expense Tracker Project
+
+**Classes:**
+
+- Expense
+- Category
+- ExpenseTracker
+- MonthlyReport
+
+**Features:**
+- Add new expenses.
+- Store expense date, amount, and category.
+- View all expenses.
+- Search expenses by category.
+- Update expense details.
+- Delete expenses.
+- Calculate total expenses.
+- Calculate category-wise expenses.
+- Generate monthly expense reports.
+- Find the highest and lowest expenses.
+- Save and load expense records using CSV or JSON.
+
+**Concepts:**
+- Classes and objects
+- Constructors
+- Encapsulation
+- Instance and class methods
+- Composition
+- File handling
+- CSV and JSON
+- Exception handling
+- Data validation
+- Date and time handling
 
 ### Day 42 — Banking Management System
 
@@ -781,7 +805,7 @@ Prepare for technical interviews covering:
 | 4 | Command Line Utility | 29 | Mini project |
 | 5 | News App | 34 / 37 | Mini project |
 | 6 | Drink Water Reminder | 38 | Mini project |
-| 7 | Desktop Notification System | 43 | Mini project |
+| 7 | Personal Expense Tracker | 41 | Mini project |
 | 8 | Banking Management System | 42 | Major project |
 | 9 | E-Commerce Management System | 43 | Major project |
 | 10 | Student Management System | 44 | Major project |
@@ -855,7 +879,6 @@ Python-OOP-Mastery-47-Days/
 ├── Day24_Multiple_Inheritance/
 ├── Day25_Multilevel_Inheritance/
 ├── Day26_Hierarchical_Hybrid/
-│
 ├── Day27_Time_Module/
 ├── Day28_Command_Line_Utility/
 ├── Day29_Walrus_Operator/
@@ -869,15 +892,13 @@ Python-OOP-Mastery-47-Days/
 ├── Day37_AsyncIO/
 ├── Day38_Multithreading/
 ├── Day39_Multiprocessing/
-├── Day40_Desktop_Notification_System/
-├── Day41_Complete_Python_Revision/
-│
+├── Day40_Complete_Python_Revision/
+├── Day41_Personal_Expense_Tracker/
 ├── Day42_Banking_Management_System/
 ├── Day43_Ecommerce_Management_System/
 ├── Day44_Student_Management_System/
 ├── Day45_Employee_Payroll_Management/
 ├── Day46_Inventory_Management_System/
-│
 └── Day47_OOP_Interview_Preparation/
 ```
 
